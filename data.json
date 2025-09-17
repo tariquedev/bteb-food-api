@@ -1,0 +1,125 @@
+{
+    "restaurants": [
+      {
+        "id": 1,
+        "name": "Spicy Bites",
+        "cuisine": "Indian",
+        "location": "Dhaka",
+        "rating": 4.5,
+        "menu": [
+          { "id": 101, "name": "Chicken Curry", "price": 8.99, "category": "Main Course" },
+          { "id": 102, "name": "Paneer Tikka", "price": 6.50, "category": "Starter" },
+          { "id": 103, "name": "Gulab Jamun", "price": 3.00, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Pasta Palace",
+        "cuisine": "Italian",
+        "location": "Chittagong",
+        "rating": 4.2,
+        "menu": [
+          { "id": 201, "name": "Spaghetti Carbonara", "price": 12.50, "category": "Main Course" },
+          { "id": 202, "name": "Garlic Bread", "price": 4.00, "category": "Starter" },
+          { "id": 203, "name": "Tiramisu", "price": 5.50, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Sushi World",
+        "cuisine": "Japanese",
+        "location": "Sylhet",
+        "rating": 4.8,
+        "menu": [
+          { "id": 301, "name": "Salmon Nigiri", "price": 10.99, "category": "Main Course" },
+          { "id": 302, "name": "Miso Soup", "price": 3.50, "category": "Starter" },
+          { "id": 303, "name": "Mochi Ice Cream", "price": 4.00, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Taco Town",
+        "cuisine": "Mexican",
+        "location": "Khulna",
+        "rating": 4.3,
+        "menu": [
+          { "id": 401, "name": "Beef Taco", "price": 6.00, "category": "Main Course" },
+          { "id": 402, "name": "Nachos", "price": 5.50, "category": "Starter" },
+          { "id": 403, "name": "Churros", "price": 3.50, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Burger Hub",
+        "cuisine": "American",
+        "location": "Barishal",
+        "rating": 4.0,
+        "menu": [
+          { "id": 501, "name": "Cheeseburger", "price": 7.50, "category": "Main Course" },
+          { "id": 502, "name": "French Fries", "price": 3.00, "category": "Starter" },
+          { "id": 503, "name": "Milkshake", "price": 4.50, "category": "Beverage" }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Curry House",
+        "cuisine": "Indian",
+        "location": "Rajshahi",
+        "rating": 4.6,
+        "menu": [
+          { "id": 601, "name": "Lamb Curry", "price": 9.50, "category": "Main Course" },
+          { "id": 602, "name": "Samosa", "price": 2.50, "category": "Starter" },
+          { "id": 603, "name": "Rasgulla", "price": 3.50, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Noodle Nook",
+        "cuisine": "Chinese",
+        "location": "Mymensingh",
+        "rating": 4.1,
+        "menu": [
+          { "id": 701, "name": "Chicken Chow Mein", "price": 8.00, "category": "Main Course" },
+          { "id": 702, "name": "Spring Rolls", "price": 4.00, "category": "Starter" },
+          { "id": 703, "name": "Fortune Cookies", "price": 2.00, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Pizza Planet",
+        "cuisine": "Italian",
+        "location": "Comilla",
+        "rating": 4.4,
+        "menu": [
+          { "id": 801, "name": "Margherita Pizza", "price": 10.00, "category": "Main Course" },
+          { "id": 802, "name": "Bruschetta", "price": 5.00, "category": "Starter" },
+          { "id": 803, "name": "Panna Cotta", "price": 4.50, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Kebab King",
+        "cuisine": "Middle Eastern",
+        "location": "Jessore",
+        "rating": 4.5,
+        "menu": [
+          { "id": 901, "name": "Chicken Kebab", "price": 8.50, "category": "Main Course" },
+          { "id": 902, "name": "Hummus", "price": 3.50, "category": "Starter" },
+          { "id": 903, "name": "Baklava", "price": 4.00, "category": "Dessert" }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Thai Spice",
+        "cuisine": "Thai",
+        "location": "Rangpur",
+        "rating": 4.2,
+        "menu": [
+          { "id": 1001, "name": "Pad Thai", "price": 9.00, "category": "Main Course" },
+          { "id": 1002, "name": "Tom Yum Soup", "price": 5.00, "category": "Starter" },
+          { "id": 1003, "name": "Mango Sticky Rice", "price": 4.50, "category": "Dessert" }
+        ]
+      }
+    ]
+  }
+  
